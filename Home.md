@@ -1,6 +1,6 @@
 
 # Graphemic-Color Synaesthesia
-
+![](img1.png)
 > The Grapheme Theme was inspired from Marc-Jacques Mächler article titled: Synaesthesia and Learning A Differentiated View of Synaesthetic Perceptional Awareness.
 
 ## Design
